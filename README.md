@@ -3,7 +3,7 @@
 **Software Engineering student** from Morocco 🇲🇦, studying in China 🇨🇳.
 I like building complete systems end to end, from data pipelines and backend services to the models that run on top of them.
 
-📫 [mohamedaminebahar@gmail.com](mailto:mohamedaminebahar@gmail.com)
+📫 [moamara2005@gmail.com](mailto:moamara2005@gmail.com)
 
 ---
 
